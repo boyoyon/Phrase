@@ -14,23 +14,17 @@
 <p>
 ●更新項目<br>
 
+・ <a href="https://boyoyon.github.io/Phrase/data/tears_in_rain.html">I've seen things you people wouldn't believe</a><br>
+　(お前たち人間には信じられないようなものを見てきた)<br>
+<br>
+---<br>
+
 ・ A judge would treat the words as evidence providing clues about the purpose of the rule. <br>
 　(裁判官は、規則の文言を、規則の目的の手がかりとなる証拠として扱う)<br>
 <br>
 　ヨシュア・ベンジオらが、2026年7月に発生した、あの事件 (OpenAI–Hugging Faceインシデント) について考察した論文<br>
 　『<a href="https://arxiv.org/html/2612.04113v1">報酬最適化は、検出されない違反行為 と動機づけられた推論を助長する</a>』<br>
 　に出てくる文言
-<br><br>
-ここでも、人間の法律が有用な類推を提供してくれる。裁判官は、規則の制定者が予見していなかった事案に規則を適用しなければならないことがしばしばある。裁判官は、規則の文言を、規則の目的の手がかりとなる証拠として扱う。例えば、公園への車両の乗り入れを禁止する規則は、緊急通報時の救急車の出動を禁止するものとは解釈されない。このようにして手続きを進める裁判官は、<strong>法の認識論的解釈</strong>に従っている。対照的に、利益最大化を追求する冷酷な企業は、企業弁護士を雇って法的抜け穴を見つけ、罰金のリスクを評価する。潜在的な罰金は、企業が方針転換する必要がある証拠としてではなく、法的に疑わしい行為から得られる潜在的な利益と比較検討すべき潜在的な費用として扱われる。彼らは<strong>法の道具主義的解釈</strong>に従っている。
-<br><br>
-　AIモードによる解説は<a href="https://boyoyon.github.io/links2papers/summary_by_ai/20261202_reward_optimization_favors_undetected_violations_and_motivated_reasoning.html">こちら</a>
-<br><br>
-・ Illusion of sequential refinement（逐次改善の幻想)<br>
-　フィードバックを受けながら回答を何度も修正しても、「最初から一発で複数回ランダムに生成して一番良いものを選んだ場合（並列サンプリング）」の限界を超えられないという現象<br>
-　『<a href="https://arxiv.org/html/2612.02313v1">フィードバックはいつ役立つのか？</a>』 で提唱された。<br>
----<br>
-・<a href="https://boyoyon.github.io/Phrase/data/there_is_however_a_certain_minimum_level.html">There is, however, a certain minimum level where this degenerative characteristic ceases to be universal. At this point automata which can reproduce themselves, or even construct higher entities, become possible. This fact, that complication, as well as organization, below a certain minimum level is degenerative, and beyond that level can become self-supporting and even increasing, will clearly play an important role in any future theory of the subject.</a><br>
-　(しかしながら、この退化的な特性が普遍的でなくなる、ある最小のレベルが存在する。この水準に達すると、自己を複製できるオートマトン、さらにはより高次の存在を構築できるオートマトンが可能になる。複雑さや組織化が、ある最小レベル未満では退化的であるのに対し、そのレベルを超えると自己維持的になり、さらには増大しうるというこの事実は、この主題に関する今後のあらゆる理論において、明らかに重要な役割を果たすことになるだろう)
 <br><br>
 
 <a href="#">先頭</a>　<a href="#0-9">0-9</a>　<a href="#A">A</a>　 <a href="#B">B</a>　 <a href="#C">C</a>　 <a href="#D">D</a>　 <a href="#E">E</a>　 <a href="#F">F</a>　 <a href="#G">G</a>　<a href="#H">H</a>　 <a href="#I">I</a>　 <a href="#J">J</a>　 <a href="#K">K</a>　 <a href="#L">L</a>　 <a href="#M">M</a>　 <a href="#N">N</a>　<a href="#O">O</a>　 <a href="#P">P</a>　 <a href="#Q">Q</a>　 <a href="#R">R</a>　 <a href="#S">S</a>　 <a href="#T">T</a>　 <a href="#U">U</a>　<a href="#V">V</a>　 <a href="#W">W</a>　 <a href="#X">X</a>　 <a href="#Y">Y</a>　 <a href="#Z">Z</a><br>
@@ -640,6 +634,11 @@ It turned out the most important part of RL might not even be the RL algorithm o
 <p>
 ● <a href="https://boyoyon.github.io/Phrase/data/discovery_by_dreaming.html">its measurable value may instead lie in recombining knowledge across experiences that have not yet co-occurred, exactly as a dreaming brain does.</a><br>
 　(その真の価値は、夢を見ている脳が行うように、まだ同時に起こっていない経験を超えて知識を組み換えることにあるのかもしれません)
+</p>
+
+<p>
+● <a href="https://boyoyon.github.io/Phrase/data/tears_in_rain.html">I've seen things you people wouldn't believe</a><br>
+　(お前たち人間には信じられないようなものを見てきた)
 </p>
 
 <h3 id="J">J</h3>
