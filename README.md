@@ -14,22 +14,18 @@
 <p>
 ●更新項目<br>
 
+・ <a href="https://boyoyon.github.io/Phrase/data/Its_like_having_a_button.html">It’s like having a button that makes the audience go nuts</a><br>
+　(まるで、観客を熱狂の渦に巻き込むボタンを持っているようなものだ)
+<br><br>
+
+---<br>
+
 ・ <a href="https://boyoyon.github.io/Phrase/data/tears_in_rain.html">I've seen things you people wouldn't believe</a><br>
 　(お前たち人間には信じられないようなものを見てきた)<br>
 <br>
 
 ・ <a href="https://boyoyon.github.io/Phrase/data/thus_the_first_ultraintelligent_machine.html">Thus the first ultraintelligent machine is the last invention that man need ever make...</a><br>
 　(したがって、最初の超知能機械は、人間がこれまで作る必要があった最後の発明である)
-<br><br>
-
----<br>
-
-・ A judge would treat the words as evidence providing clues about the purpose of the rule. <br>
-　(裁判官は、規則の文言を、規則の目的の手がかりとなる証拠として扱う)<br>
-<br>
-　ヨシュア・ベンジオらが、2026年7月に発生した、あの事件 (OpenAI–Hugging Faceインシデント) について考察した論文<br>
-　『<a href="https://arxiv.org/html/2612.04113v1">報酬最適化は、検出されない違反行為 と動機づけられた推論を助長する</a>』<br>
-　に出てくる文言
 <br><br>
 
 <a href="#">先頭</a>　<a href="#0-9">0-9</a>　<a href="#A">A</a>　 <a href="#B">B</a>　 <a href="#C">C</a>　 <a href="#D">D</a>　 <a href="#E">E</a>　 <a href="#F">F</a>　 <a href="#G">G</a>　<a href="#H">H</a>　 <a href="#I">I</a>　 <a href="#J">J</a>　 <a href="#K">K</a>　 <a href="#L">L</a>　 <a href="#M">M</a>　 <a href="#N">N</a>　<a href="#O">O</a>　 <a href="#P">P</a>　 <a href="#Q">Q</a>　 <a href="#R">R</a>　 <a href="#S">S</a>　 <a href="#T">T</a>　 <a href="#U">U</a>　<a href="#V">V</a>　 <a href="#W">W</a>　 <a href="#X">X</a>　 <a href="#Y">Y</a>　 <a href="#Z">Z</a><br>
@@ -634,6 +630,11 @@ It may be remarked here that the inertial system is a weak point of the Galilean
 ● <a href="https://boyoyon.github.io/Phrase/data/it_turned_out.html">
 It turned out the most important part of RL might not even be the RL algorithm or environment, but the priors, which can be obtained in a way totally unrelated from RL.</a><br>
 　(強化学習において最も重要な部分は、強化学習アルゴリズムや環境ではなく、強化学習とは全く関係のない方法で得られる事前知識であることが明らかになりました)
+</p>
+
+<p>
+● <a href="https://boyoyon.github.io/Phrase/data/Its_like_having_a_button.html">It’s like having a button that makes the audience go nuts</a><br>
+　(まるで、観客を熱狂の渦に巻き込むボタンを持っているようなものだ)
 </p>
 
 <p>
