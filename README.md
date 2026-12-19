@@ -14,6 +14,14 @@
 <p>
 ●更新項目<br>
 
+・ <a href="https://boyoyon.github.io/Phrase/data/fundamental_problem_of_communication.html">The fundamental problem of communication is that of reproducing at one point either exactly or approximately a message selected at another point.</a><br>
+　(通信の根本的な問題は、ある地点で選ばれたメッセージを、別の地点で正確にあるいは近似的に再現することである)
+<br><br>
+
+・ <a href="https://boyoyon.github.io/Phrase/data/i_look_at_the_natural_geological_record.html">I look at the natural geological record, as a history of the world imperfectly kept, and written in a changing dialect</a><br>
+　(私は自然の地質学的記録を、不完全に保存され、しかも変化し続ける方言で書かれた世界の歴史書のようなものだと考えている)
+<br><br>
+---<br>
 ・ <a href="https://boyoyon.github.io/Phrase/data/kurz_zusammengefaßt.html">Kurz zusammengefaßt kann ich die ganze Tat als einen Akt der Verzweiflung bezeichnen. Denn von Natur aus bin ich friedlich und bedenklichen Abenteuern abgeneigt.</a><br>
 　(手短に言えば、私が行ったこと全体は『窮余の策（絶望の行為）』と呼ぶことができるでしょう。というのも、私は本来穏健な性格であり、疑わしい冒険は好まないからです)
 <br><br>
@@ -24,10 +32,6 @@
 
 ・ <a href="https://boyoyon.github.io/Phrase/data/head_in_the_sand_objection.html">The 'Heads in the Sand' Objection</a><br>
 　(頭を砂に埋める反論)
-<br><br>
----<br>
-・ <a href="https://boyoyon.github.io/Phrase/data/too_meaningless_to_deserve_discussion.html">too meaningless to deserve discussion</a><br>
-　( 議論するに値しないほど無意味である )
 <br><br>
 
 <a href="#">先頭</a>　<a href="#0-9">0-9</a>　<a href="#A">A</a>　 <a href="#B">B</a>　 <a href="#C">C</a>　 <a href="#D">D</a>　 <a href="#E">E</a>　 <a href="#F">F</a>　 <a href="#G">G</a>　<a href="#H">H</a>　 <a href="#I">I</a>　 <a href="#J">J</a>　 <a href="#K">K</a>　 <a href="#L">L</a>　 <a href="#M">M</a>　 <a href="#N">N</a>　<a href="#O">O</a>　 <a href="#P">P</a>　 <a href="#Q">Q</a>　 <a href="#R">R</a>　 <a href="#S">S</a>　 <a href="#T">T</a>　 <a href="#U">U</a>　<a href="#V">V</a>　 <a href="#W">W</a>　 <a href="#X">X</a>　 <a href="#Y">Y</a>　 <a href="#Z">Z</a><br>
@@ -366,6 +370,11 @@ framing intuition evolutionarily as a pathfinding mechanism emerging from the br
 </p>
 
 <p>
+● <a href="https://boyoyon.github.io/Phrase/data/fundamental_problem_of_communication.html">The fundamental problem of communication is that of reproducing at one point either exactly or approximately a message selected at another point.</a><br>
+　(通信の根本的な問題は、ある地点で選ばれたメッセージを、別の地点で正確にあるいは近似的に再現することである)
+</p>
+
+<p>
 ● <a href="https://boyoyon.github.io/Phrase/data/stetigkeit_und_irrationale_zahlen.html">Für mich war damals dies Gefühl der Unbefriedigung ein so überwältigendes, daß ich den festen Entschluß faßte, so lange nachzudenken, bis ich eine rein arithmetische und völlig strenge Begründung der Prinzipien der Infinitesimalanalysis gefunden haben würde. </a><br>
 　(当時、私にとってこの不満の念はあまりに強烈なものであったため、無限小解析の諸原理に対して、純粋に算術的かつ完全に厳密な基礎を見出すまで、考察を突き詰めていくと固く決意したのである)<br>
 　「Stetigkeit und irrationale Zahlen」 Von Richard Dedekind (1892)<br>
@@ -439,6 +448,12 @@ THE HEAD AND IN FRONTAL ATTACK ON AN ENGLISH WRITER THAT THE CHARACTER OF THIS P
 ● <a href="https://boyoyon.github.io/Phrase/data/i_have_never_known_much.html">
 I have never known much good done by those who affected to trade for the public good. </a><br>
 　(公益のために商売をしていると称する人々によって、大きな善がなされた例を私は知らない)<br>
+</p>
+
+<p>
+● <a href="https://boyoyon.github.io/Phrase/data/i_look_at_the_natural_geological_record.html">I look at the natural geological record, as a history of the world imperfectly kept, and written in a changing dialect</a><br>
+　(私は自然の地質学的記録を、不完全に保存され、しかも変化し続ける方言で書かれた世界の歴史書のようなものだと考えている)
+<br><br>
 </p>
 
 <p>
