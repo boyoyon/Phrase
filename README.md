@@ -14,10 +14,23 @@
 <p>
 ●更新項目<br>
 
+・ <a href="https://boyoyon.github.io/Phrase/data/one_day_the_great_european_war_would_come.html">one day the great European War would come out of some damned foolish thing in the Balkans.</a><br>
+　(いつかバルカン半島での、とるに足らない馬鹿げた出来事がきっかけとなって、ヨーロッパ全土を巻き込む大戦争が起こるだろう)
+<br><br>
+・ <a href="https://boyoyon.github.io/Phrase/data/er_hat_einen_zipfel.html">Er hat einen Zipfel des großen Schleiers gelüftet.</a><br>
+　(He has lifted a corner of the great veil.<br>
+　彼は偉大なベールの片隅を持ち上げた)
+<br><br>
+
+・ <a href="https://boyoyon.github.io/Phrase/data/man_kann_auch_ganz_burleske_falle_konstruieren.html">Man kann auch ganz burleske Fälle konstruieren. Eine Katze wird in eine Stahlkammer gesperrt, zusammen mit folgender Höllenmaschine (die man gegen den direkten Zugriff der Katze sichern muß): in einem GEIGERSChen Zählrohr befindet sich eine winzige Menge radioaktiver Substanz, so wenig, daß im Lauf einer Stunde vielleicht eines von den Atomen zerfällt, ebenso wahrscheinlich aber auch keines; geschieht es, so spricht das Zählrohr an und betätigt über ein Relais ein Hämmerchen, das ein Kölbchen mit Blausäure zertrümmert. Hat man dieses ganze System eine Stunde lang sich selbst überlassen, so wird man sich sagen, daß die Katze noch lebt, wenn inzwischen kein Atom zerfallen ist. Der erste Atomzerfall würde sie vergiftet haben. Die y-Funktion des ganzen Systems würde das so zum Ausdruck bringen, daß in ihr die lebende und die tote Katze (s. v. v.) zu gleichen Teilen gemischt oder verschmiert sind.</a><br>
+　(極めて滑稽な状況を想定することもできる。鋼鉄製の箱の中に猫を閉じ込め、そこに（猫が直接手を触れられないように隔離した状態で）次のような「悪魔の装置」を設置する。ガイガーカウンターの内部には、ごく微量の放射性物質が置かれている。その量は、1時間の間に原子が1個崩壊するか、あるいは1個も崩壊しないか、といった程度の極めてわずかなものだ。もし原子が崩壊すれば、ガイガーカウンターが作動し、リレーを介して小さなハンマーが振り下ろされ、シアン化水素（青酸）の入った小瓶が割れる仕組みになっている。この装置全体を1時間そのまま放置しておいた場合、その間に原子が一つも崩壊しなければ、猫は生きていると結論づけられるだろう。しかし、たった1個でも原子が崩壊すれば、猫は毒にやられて死んでしまう。この系全体の波動関数（
+ 関数）は、生きている猫と死んでいる猫が等しい割合で混ざり合った状態――いわば「重なり合った」状態――として表現されることになる。)
+<br><br>
+---<br>
 ・ Scrambled eggs, oh my baby how I love your legs<br>
 　（スクランブルエッグ、ああベイビー、君の脚が大好きだ）<br>
 <br>
-ポール・マッカートニーが夢の中でメロディを思いついた際、忘れないように仮の歌詞をつけて歌っていた。
+ポール・マッカートニーが夢の中で Yesterday のメロディを思いついた際、忘れないように仮の歌詞をつけて歌っていた。
 <br><br>
 
 ・ <a href="https://boyoyon.github.io/Phrase/data/fundamental_problem_of_communication.html">The fundamental problem of communication is that of reproducing at one point either exactly or approximately a message selected at another point.</a><br>
@@ -26,18 +39,6 @@
 
 ・ <a href="https://boyoyon.github.io/Phrase/data/i_look_at_the_natural_geological_record.html">I look at the natural geological record, as a history of the world imperfectly kept, and written in a changing dialect</a><br>
 　(私は自然の地質学的記録を、不完全に保存され、しかも変化し続ける方言で書かれた世界の歴史書のようなものだと考えている)
-<br><br>
----<br>
-・ <a href="https://boyoyon.github.io/Phrase/data/kurz_zusammengefaßt.html">Kurz zusammengefaßt kann ich die ganze Tat als einen Akt der Verzweiflung bezeichnen. Denn von Natur aus bin ich friedlich und bedenklichen Abenteuern abgeneigt.</a><br>
-　(手短に言えば、私が行ったこと全体は『窮余の策（絶望の行為）』と呼ぶことができるでしょう。というのも、私は本来穏健な性格であり、疑わしい冒険は好まないからです)
-<br><br>
-
-・ <a href="https://boyoyon.github.io/Phrase/data/es_war.html">Es war, wie wenn einem der Boden unter den Füßen weggezogen wurde, ohne daß irgendwo ein fester Grund zu sehen gewesen wäre, auf dem man hätte bauen können.</a><br>
-　(まるで足元の地面が引き抜かれてしまったかのようであり、何かを築き上げようにも、そのための確かな足場はどこにも見当たらなかった。)
-<br><br>
-
-・ <a href="https://boyoyon.github.io/Phrase/data/head_in_the_sand_objection.html">The 'Heads in the Sand' Objection</a><br>
-　(頭を砂に埋める反論)
 <br><br>
 
 <a href="#">先頭</a>　<a href="#0-9">0-9</a>　<a href="#A">A</a>　 <a href="#B">B</a>　 <a href="#C">C</a>　 <a href="#D">D</a>　 <a href="#E">E</a>　 <a href="#F">F</a>　 <a href="#G">G</a>　<a href="#H">H</a>　 <a href="#I">I</a>　 <a href="#J">J</a>　 <a href="#K">K</a>　 <a href="#L">L</a>　 <a href="#M">M</a>　 <a href="#N">N</a>　<a href="#O">O</a>　 <a href="#P">P</a>　 <a href="#Q">Q</a>　 <a href="#R">R</a>　 <a href="#S">S</a>　 <a href="#T">T</a>　 <a href="#U">U</a>　<a href="#V">V</a>　 <a href="#W">W</a>　 <a href="#X">X</a>　 <a href="#Y">Y</a>　 <a href="#Z">Z</a><br>
@@ -305,6 +306,12 @@ Easy to Catch a Liar, Hard to Clear an Honest One</a><br>
 </p>
 
 <p>
+● <a href="https://boyoyon.github.io/Phrase/data/er_hat_einen_zipfel.html">Er hat einen Zipfel des großen Schleiers gelüftet.</a><br>
+　(He has lifted a corner of the great veil.<br>
+　彼は偉大なベールの片隅を持ち上げた)
+</p>
+
+<p>
 ●era of proof abundance: <a href="https://boyoyon.github.io/Phrase/data/era_of_proof_abundance.html">In short, we will transition from an era of proof scarcity to an era of proof abundance.</a><br>
 　(要するに、私たちは「証明が希少な時代」から「証明が過剰な時代」へと移行しようとしているのです)
 </p>
@@ -409,6 +416,15 @@ framing intuition evolutionarily as a pathfinding mechanism emerging from the br
 ● <a href="https://boyoyon.github.io/Phrase/data/half_the_job.html">
 Half the job involves finding out what the new capabilities can do for people.</a><br>
 　(仕事の半分は、新しい機能が人々に何をもたらすのかを見極めることです)
+</p>
+
+<p>
+„Hast Du gesehen, dass der Bohm (wie übrigens vor 25 Jahren schon de Broglie) glaubt, dass er die Quantentheorie deterministisch umdeuten kann? Der Weg scheint mir zu billig. Aber Du kannst das natürlich besser beurteilen.“<br>
+　(ボームが（ところで25年前にすでにド・ブロイがそうであったように）量子論を決定論的に再解釈できると信じているのに気づいたかね？そのやり方は私には安っぽすぎるように思える。もっとも、君のほうがこれについては私よりずっとうまく判断できるだろうが。)<br>
+<br>
+　アインシュタインからマックス・ボルンへの1952年5月12日付の手紙
+<br><br>
+　ボーム理論が既存の量子力学の公式を数学的に変形しただけで、新しい物理的予測を何ひとつ生み出していない点を問題視しました。
 </p>
 
 <p>
@@ -520,16 +536,23 @@ If two or more atoms have phase waves that exactly overlap---so that one may say
 </p>
 
 <p>
-・<a href="https://boyoyon.github.io/Phrase/data/youve_got_a_cult.html">
+● If we embed “maternal instincts” in AI now, we could ensure it does not want to get rid of us<br>
+　(もし今、AIに「母性本能」を組み込めば、AIが私たちを排除しようとしないようにすることができるだろう。) <Br>
+　Geoffrey Hinton
+</p>
+
+<p>
+● <a href="https://boyoyon.github.io/Phrase/data/youve_got_a_cult.html">
 if you can get people to believe something obviously absurd then you've got a cult</a><br>
 　(それほど明らかに馬鹿げたことを人々に信じ込ませることができるのなら、それはもうカルトだと言える)
 </p>
 
 <p>
-● If we embed “maternal instincts” in AI now, we could ensure it does not want to get rid of us<br>
-　(もし今、AIに「母性本能」を組み込めば、AIが私たちを排除しようとしないようにすることができるだろう。) <Br>
-　Geoffrey Hinton
+● If you understand `2001’ completely, we’ve failed,” Clarke said. “We wanted to raise far more questions than we answered.<br>
+　(『2001年宇宙の旅』を完全に理解できたとしたら、それは私たちの失敗だ」とクラークは語った。「私たちは、答えられる以上の多くの疑問を提起したかったのだ。)<br>
+　アーサー・C・クラーク
 </p>
+
 
 <p>
 ・ <a href="https://boyoyon.github.io/Phrase/data/if_we_revert.html">
@@ -763,6 +786,12 @@ The Macintosh interface is very much like a pidgin. First and foremost, the Maci
 　(Macintoshのインターフェースは、まさに「混合語言語」のようなものなのです。 何よりもまず、Macintoshのインターフェースは習得が容易です。この「習得のしやすさ」こそが、Macintoshのインターフェース開発を推進した原動力でした)<br>
 </p>
 
+<p>
+● <a href="https://boyoyon.github.io/Phrase/data/man_kann_auch_ganz_burleske_falle_konstruieren.html">Man kann auch ganz burleske Fälle konstruieren. Eine Katze wird in eine Stahlkammer gesperrt, zusammen mit folgender Höllenmaschine (die man gegen den direkten Zugriff der Katze sichern muß): in einem GEIGERSChen Zählrohr befindet sich eine winzige Menge radioaktiver Substanz, so wenig, daß im Lauf einer Stunde vielleicht eines von den Atomen zerfällt, ebenso wahrscheinlich aber auch keines; geschieht es, so spricht das Zählrohr an und betätigt über ein Relais ein Hämmerchen, das ein Kölbchen mit Blausäure zertrümmert. Hat man dieses ganze System eine Stunde lang sich selbst überlassen, so wird man sich sagen, daß die Katze noch lebt, wenn inzwischen kein Atom zerfallen ist. Der erste Atomzerfall würde sie vergiftet haben. Die y-Funktion des ganzen Systems würde das so zum Ausdruck bringen, daß in ihr die lebende und die tote Katze (s. v. v.) zu gleichen Teilen gemischt oder verschmiert sind.</a><br>
+　(極めて滑稽な状況を想定することもできる。鋼鉄製の箱の中に猫を閉じ込め、そこに（猫が直接手を触れられないように隔離した状態で）次のような「悪魔の装置」を設置する。ガイガーカウンターの内部には、ごく微量の放射性物質が置かれている。その量は、1時間の間に原子が1個崩壊するか、あるいは1個も崩壊しないか、といった程度の極めてわずかなものだ。もし原子が崩壊すれば、ガイガーカウンターが作動し、リレーを介して小さなハンマーが振り下ろされ、シアン化水素（青酸）の入った小瓶が割れる仕組みになっている。この装置全体を1時間そのまま放置しておいた場合、その間に原子が一つも崩壊しなければ、猫は生きていると結論づけられるだろう。しかし、たった1個でも原子が崩壊すれば、猫は毒にやられて死んでしまう。この系全体の波動関数（
+ 関数）は、生きている猫と死んでいる猫が等しい割合で混ざり合った状態――いわば「重なり合った」状態――として表現されることになる。)
+</p>
+
 <p id="self_preservation">
 ● <a href="https://boyoyon.github.io/Phrase/data/instrumental_convergence.html">many agents that do not care intrinsically about their own survival would, under a fairly wide range of conditions, care instrumentally about their own survival in order to accomplish their final goals.</a><br>
 　(自身の生存を本質的に重視しないエージェントであっても、かなり広範な条件下においては、究極的な目標を達成するために、手段として自身の生存を重視するようになるでしょう)
@@ -872,6 +901,11 @@ spurious correlations">偽りの相関関係</a>
 <p>
 ● <a href="https://boyoyon.github.io/Phrase/data/Ogni_corpo_ombroso.html">Ogni corpo ombroso empie la circunstante aria d'infinite sue similitudini,</a><br>
 　(光と影の中のすべての物体は、周囲の空気を自身の無限のイメージで満たす。)
+</p>
+
+<p>
+● <a href="https://boyoyon.github.io/Phrase/data/one_day_the_great_european_war_would_come.html">one day the great European War would come out of some damned foolish thing in the Balkans.</a><br>
+　(いつかバルカン半島での、とるに足らない馬鹿げた出来事がきっかけとなって、ヨーロッパ全土を巻き込む大戦争が起こるだろう)
 </p>
 
 <p>
@@ -993,7 +1027,7 @@ Revenge is a dish best served cold</a><br>
 ● Scrambled eggs, oh my baby how I love your legs<br>
 　（スクランブルエッグ、ああベイビー、君の脚が大好きだ）<br>
 <br>
-ポール・マッカートニーが夢の中でメロディを思いついた際、忘れないように仮の歌詞をつけて歌っていた。
+ポール・マッカートニーが夢の中で Yesterday のメロディを思いついた際、忘れないように仮の歌詞をつけて歌っていた。
 </p>
 
 <p>
@@ -1137,6 +1171,12 @@ Horace Walpole
 </p>
 
 <p>
+● To me faith means not worrying <br>
+　　(私にとって信仰とは、心配しないことだ) <br>
+　　John Dewey (ジョン・デューイ 1859-1952) 米国のプラグマティズム（実用主義）を代表する哲学者
+</p>
+
+<p>
 ● <a href="https://boyoyon.github.io/Phrase/data/too_meaningless_to_deserve_discussion.html">too meaningless to deserve discussion</a><br>
 　( 議論するに値しないほど無意味である )
 </p>
@@ -1152,6 +1192,12 @@ Horace Walpole
 　(風などの自然なストレス要因が欠如していたために樹木が枯死した)
 </p>
 
+<p>
+● Tristo è quel discepolo che non avanza il suo maestro.<br>
+　　(Poor is the pupil who does not surpass his master)<br>
+　　(師を超えられない弟子は不幸だ)<br>
+　　レオナルドダヴィンチの手稿の中のことば。
+</p>
 
 <h3 id="U">U</h3>
 
@@ -1291,6 +1337,10 @@ While it is impossible to describe any quale exhaustively in words, a quale can 
 <p>
 ● <a href="https://boyoyon.github.io/Phrase/data/their_dreams.html">
 彼らの夢は、地球全体をワイヤレスで覆いつくすことによってリアルタイムでインタラクティブなネットワークを形成し、民主主義社会を発展させていこうという、高邁なものだった。</a>
+</p>
+
+<p>
+● <a href="https://x.com/wonosatoru/status/1740554158229569607">かわいい方が表だよ</a> (2023/12/29)
 </p>
 
 <p>
