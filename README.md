@@ -14,6 +14,12 @@
 <p>
 ●更新項目<br>
 
+・ <a href="https://boyoyon.github.io/Phrase/data/if_we_aim.html">
+If we aim deliberately at the impoverishment of Central Europe, vengeance, I dare predict, will not limp. Nothing can then delay for very long that final civil war between the forces of Reaction and the despairing convulsions of Revolution, before which the horrors of the late German war will fade into nothing, and which will destroy, whoever is victor, the civilisation and the progress of our generation. </a><br>
+　(もし我々が意図的に中央ヨーロッパの貧困化を目指すならば、復讐は――あえて予言するが――決して遅れることはないだろう。そうなれば、反動勢力と絶望的な革命の激動との間で行われる『最後の内戦』を長く遅らせることは何人にもできない。その内戦の惨禍の前では、先のドイツ戦争（第一次世界大戦）の恐怖など無に等しくなり、どちらが勝利しようとも、我々の世代の文明と進歩は破壊し尽くされるだろう。)
+<br><br>
+
+---<br>
 ・ <a href="https://boyoyon.github.io/Phrase/data/one_day_the_great_european_war_would_come.html">one day the great European War would come out of some damned foolish thing in the Balkans.</a><br>
 　(いつかバルカン半島での、とるに足らない馬鹿げた出来事がきっかけとなって、ヨーロッパ全土を巻き込む大戦争が起こるだろう)
 <br><br>
@@ -25,12 +31,6 @@
 ・ <a href="https://boyoyon.github.io/Phrase/data/man_kann_auch_ganz_burleske_falle_konstruieren.html">Man kann auch ganz burleske Fälle konstruieren. Eine Katze wird in eine Stahlkammer gesperrt, zusammen mit folgender Höllenmaschine (die man gegen den direkten Zugriff der Katze sichern muß): in einem GEIGERSChen Zählrohr befindet sich eine winzige Menge radioaktiver Substanz, so wenig, daß im Lauf einer Stunde vielleicht eines von den Atomen zerfällt, ebenso wahrscheinlich aber auch keines; geschieht es, so spricht das Zählrohr an und betätigt über ein Relais ein Hämmerchen, das ein Kölbchen mit Blausäure zertrümmert. Hat man dieses ganze System eine Stunde lang sich selbst überlassen, so wird man sich sagen, daß die Katze noch lebt, wenn inzwischen kein Atom zerfallen ist. Der erste Atomzerfall würde sie vergiftet haben. Die y-Funktion des ganzen Systems würde das so zum Ausdruck bringen, daß in ihr die lebende und die tote Katze (s. v. v.) zu gleichen Teilen gemischt oder verschmiert sind.</a><br>
 　(極めて滑稽な状況を想定することもできる。鋼鉄製の箱の中に猫を閉じ込め、そこに（猫が直接手を触れられないように隔離した状態で）次のような「悪魔の装置」を設置する。ガイガーカウンターの内部には、ごく微量の放射性物質が置かれている。その量は、1時間の間に原子が1個崩壊するか、あるいは1個も崩壊しないか、といった程度の極めてわずかなものだ。もし原子が崩壊すれば、ガイガーカウンターが作動し、リレーを介して小さなハンマーが振り下ろされ、シアン化水素（青酸）の入った小瓶が割れる仕組みになっている。この装置全体を1時間そのまま放置しておいた場合、その間に原子が一つも崩壊しなければ、猫は生きていると結論づけられるだろう。しかし、たった1個でも原子が崩壊すれば、猫は毒にやられて死んでしまう。この系全体の波動関数（
  関数）は、生きている猫と死んでいる猫が等しい割合で混ざり合った状態――いわば「重なり合った」状態――として表現されることになる。)
-<br><br>
----<br>
-・ Scrambled eggs, oh my baby how I love your legs<br>
-　（スクランブルエッグ、ああベイビー、君の脚が大好きだ）<br>
-<br>
-ポール・マッカートニーが夢の中で Yesterday のメロディを思いついた際、忘れないように仮の歌詞をつけて歌っていた。
 <br><br>
 
 ・ <a href="https://boyoyon.github.io/Phrase/data/fundamental_problem_of_communication.html">The fundamental problem of communication is that of reproducing at one point either exactly or approximately a message selected at another point.</a><br>
@@ -530,6 +530,12 @@ If two or more atoms have phase waves that exactly overlap---so that one may say
 </p>
 
 <p>
+● <a href="https://boyoyon.github.io/Phrase/data/if_we_aim.html">
+If we aim deliberately at the impoverishment of Central Europe, vengeance, I dare predict, will not limp. Nothing can then delay for very long that final civil war between the forces of Reaction and the despairing convulsions of Revolution, before which the horrors of the late German war will fade into nothing, and which will destroy, whoever is victor, the civilisation and the progress of our generation. </a><br>
+　(もし我々が意図的に中央ヨーロッパの貧困化を目指すならば、復讐は――あえて予言するが――決して遅れることはないだろう。そうなれば、反動勢力と絶望的な革命の激動との間で行われる『最後の内戦』を長く遅らせることは何人にもできない。その内戦の惨禍の前では、先のドイツ戦争（第一次世界大戦）の恐怖など無に等しくなり、どちらが勝利しようとも、我々の世代の文明と進歩は破壊し尽くされるだろう。)
+</p>
+
+<p>
 ● If we approach a task with ignorance, it can remove the barricade of knowledge blocking progress.<br>
 　(無知の状態で課題に取り組むことは、進歩を阻んでいる知識の壁（バリケード）を取り除くことにつながる)<br>
 　『The Creative Act: A Way of Being (リック・ルービンの創作術)』 Rick Rubin
@@ -542,6 +548,12 @@ If two or more atoms have phase waves that exactly overlap---so that one may say
 </p>
 
 <p>
+・ <a href="https://boyoyon.github.io/Phrase/data/if_we_revert.html">
+If we revert to the earliest primordial types of mechanical life</a>, to the lever, the wedge, the inclined plane, the screw and the pulley, or (for analogy would lead us one step further) to that one primordial type from which all the mechanical kingdom has been developed, we mean to the lever itself, and if we then examine the machinery of the Great Eastern, we find ourselves almost awestruck at the vast development of the mechanical world, at the gigantic strides with which it has advanced in comparison with the slow progress of the animal and vegetable kingdom. We shall fi nd it impossible to refrain from asking ourselves what the end of this mighty movement is to be. In what direction is it tending? <br>
+　(機械的生命の最も初期の根源的な形態――すなわち、てこ、くさび、斜面、ねじ、滑車――に立ち返ってみよう。あるいは、類推をさらに一歩進めて、あらゆる機械の世界がそこから発展してきた「唯一の根源的形態」、つまり「てこ」そのものにまで遡ってみよう。その上で、「グレート・イースタン号」の機構を観察すれば、私たちは機械の世界が遂げた途方もない発展を目の当たりにし、畏敬の念を抱かざるを得ないだろう。動植物界の緩やかな歩みと比べれば、機械の世界はなんと巨大な歩幅で前進してきたことか。私たちは、この強大な運動の終着点はどこにあるのか、と自問せずにはいられないはずだ。いったい、それはどのような方向へ向かっているのだろうか。)
+</p>
+
+<p>
 ● <a href="https://boyoyon.github.io/Phrase/data/youve_got_a_cult.html">
 if you can get people to believe something obviously absurd then you've got a cult</a><br>
 　(それほど明らかに馬鹿げたことを人々に信じ込ませることができるのなら、それはもうカルトだと言える)
@@ -551,13 +563,6 @@ if you can get people to believe something obviously absurd then you've got a cu
 ● If you understand `2001’ completely, we’ve failed,” Clarke said. “We wanted to raise far more questions than we answered.<br>
 　(『2001年宇宙の旅』を完全に理解できたとしたら、それは私たちの失敗だ」とクラークは語った。「私たちは、答えられる以上の多くの疑問を提起したかったのだ。)<br>
 　アーサー・C・クラーク
-</p>
-
-
-<p>
-・ <a href="https://boyoyon.github.io/Phrase/data/if_we_revert.html">
-If we revert to the earliest primordial types of mechanical life</a>, to the lever, the wedge, the inclined plane, the screw and the pulley, or (for analogy would lead us one step further) to that one primordial type from which all the mechanical kingdom has been developed, we mean to the lever itself, and if we then examine the machinery of the Great Eastern, we find ourselves almost awestruck at the vast development of the mechanical world, at the gigantic strides with which it has advanced in comparison with the slow progress of the animal and vegetable kingdom. We shall fi nd it impossible to refrain from asking ourselves what the end of this mighty movement is to be. In what direction is it tending? <br>
-　(機械的生命の最も初期の根源的な形態――すなわち、てこ、くさび、斜面、ねじ、滑車――に立ち返ってみよう。あるいは、類推をさらに一歩進めて、あらゆる機械の世界がそこから発展してきた「唯一の根源的形態」、つまり「てこ」そのものにまで遡ってみよう。その上で、「グレート・イースタン号」の機構を観察すれば、私たちは機械の世界が遂げた途方もない発展を目の当たりにし、畏敬の念を抱かざるを得ないだろう。動植物界の緩やかな歩みと比べれば、機械の世界はなんと巨大な歩幅で前進してきたことか。私たちは、この強大な運動の終着点はどこにあるのか、と自問せずにはいられないはずだ。いったい、それはどのような方向へ向かっているのだろうか。)
 </p>
 
 <p id="if_you_suspect">
