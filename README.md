@@ -662,10 +662,6 @@ It may be remarked here that the inertial system is a weak point of the Galilean
 </p>
 
 <p>
-● <a href="https://boyoyon.github.io/Phrase/data/it_feels_strange.html">かつて（独立戦争で）反乱を起こした国に行くのは変な感じ（でも200年経っているから、もう問題ないでしょう）</a>
-</p>
-
-<p>
 ● <a href="https://boyoyon.github.io/Phrase/data/truth_universally_acknowledged.html">It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.</a><br>
 　(独身で財産をもっている男性なら妻を欲しがっているに違いないというのが、一般に知られている真理である)<br>
 </p>
@@ -1313,6 +1309,10 @@ While it is impossible to describe any quale exhaustively in words, a quale can 
 </p>
 
 <h3 id="Ka">か</h3>
+
+<p>
+● <a href="https://boyoyon.github.io/Phrase/data/it_feels_strange.html">かつて（独立戦争で）反乱を起こした国に行くのは変な感じ（でも200年経っているから、もう問題ないでしょう）</a>
+</p>
 
 <p>
 ● 哀しみの荘則棟<br>
