@@ -14,31 +14,13 @@
 <p>
 ●更新項目<br>
 
-・ <a href="https://boyoyon.github.io/Phrase/data/if_we_aim.html">
-If we aim deliberately at the impoverishment of Central Europe, vengeance, I dare predict, will not limp. Nothing can then delay for very long that final civil war between the forces of Reaction and the despairing convulsions of Revolution, before which the horrors of the late German war will fade into nothing, and which will destroy, whoever is victor, the civilisation and the progress of our generation. </a><br>
-　(もし我々が意図的に中央ヨーロッパの貧困化を目指すならば、復讐は――あえて予言するが――決して遅れることはないだろう。そうなれば、反動勢力と絶望的な革命の激動との間で行われる『最後の内戦』を長く遅らせることは何人にもできない。その内戦の惨禍の前では、先のドイツ戦争（第一次世界大戦）の恐怖など無に等しくなり、どちらが勝利しようとも、我々の世代の文明と進歩は破壊し尽くされるだろう。)
+・ <a href="https://boyoyon.github.io/Phrase/data/it_feels_strange.html">かつて（独立戦争で）反乱を起こした国に行くのは変な感じ（でも200年経っているから、もう問題ないでしょう）</a>
 <br><br>
 
 ---<br>
-・ <a href="https://boyoyon.github.io/Phrase/data/one_day_the_great_european_war_would_come.html">one day the great European War would come out of some damned foolish thing in the Balkans.</a><br>
-　(いつかバルカン半島での、とるに足らない馬鹿げた出来事がきっかけとなって、ヨーロッパ全土を巻き込む大戦争が起こるだろう)
-<br><br>
-・ <a href="https://boyoyon.github.io/Phrase/data/er_hat_einen_zipfel.html">Er hat einen Zipfel des großen Schleiers gelüftet.</a><br>
-　(He has lifted a corner of the great veil.<br>
-　彼は偉大なベールの片隅を持ち上げた)
-<br><br>
-
-・ <a href="https://boyoyon.github.io/Phrase/data/man_kann_auch_ganz_burleske_falle_konstruieren.html">Man kann auch ganz burleske Fälle konstruieren. Eine Katze wird in eine Stahlkammer gesperrt, zusammen mit folgender Höllenmaschine (die man gegen den direkten Zugriff der Katze sichern muß): in einem GEIGERSChen Zählrohr befindet sich eine winzige Menge radioaktiver Substanz, so wenig, daß im Lauf einer Stunde vielleicht eines von den Atomen zerfällt, ebenso wahrscheinlich aber auch keines; geschieht es, so spricht das Zählrohr an und betätigt über ein Relais ein Hämmerchen, das ein Kölbchen mit Blausäure zertrümmert. Hat man dieses ganze System eine Stunde lang sich selbst überlassen, so wird man sich sagen, daß die Katze noch lebt, wenn inzwischen kein Atom zerfallen ist. Der erste Atomzerfall würde sie vergiftet haben. Die y-Funktion des ganzen Systems würde das so zum Ausdruck bringen, daß in ihr die lebende und die tote Katze (s. v. v.) zu gleichen Teilen gemischt oder verschmiert sind.</a><br>
-　(極めて滑稽な状況を想定することもできる。鋼鉄製の箱の中に猫を閉じ込め、そこに（猫が直接手を触れられないように隔離した状態で）次のような「悪魔の装置」を設置する。ガイガーカウンターの内部には、ごく微量の放射性物質が置かれている。その量は、1時間の間に原子が1個崩壊するか、あるいは1個も崩壊しないか、といった程度の極めてわずかなものだ。もし原子が崩壊すれば、ガイガーカウンターが作動し、リレーを介して小さなハンマーが振り下ろされ、シアン化水素（青酸）の入った小瓶が割れる仕組みになっている。この装置全体を1時間そのまま放置しておいた場合、その間に原子が一つも崩壊しなければ、猫は生きていると結論づけられるだろう。しかし、たった1個でも原子が崩壊すれば、猫は毒にやられて死んでしまう。この系全体の波動関数（
- 関数）は、生きている猫と死んでいる猫が等しい割合で混ざり合った状態――いわば「重なり合った」状態――として表現されることになる。)
-<br><br>
-
-・ <a href="https://boyoyon.github.io/Phrase/data/fundamental_problem_of_communication.html">The fundamental problem of communication is that of reproducing at one point either exactly or approximately a message selected at another point.</a><br>
-　(通信の根本的な問題は、ある地点で選ばれたメッセージを、別の地点で正確にあるいは近似的に再現することである)
-<br><br>
-
-・ <a href="https://boyoyon.github.io/Phrase/data/i_look_at_the_natural_geological_record.html">I look at the natural geological record, as a history of the world imperfectly kept, and written in a changing dialect</a><br>
-　(私は自然の地質学的記録を、不完全に保存され、しかも変化し続ける方言で書かれた世界の歴史書のようなものだと考えている)
+・ <a href="https://boyoyon.github.io/Phrase/data/if_we_aim.html">
+If we aim deliberately at the impoverishment of Central Europe, vengeance, I dare predict, will not limp. Nothing can then delay for very long that final civil war between the forces of Reaction and the despairing convulsions of Revolution, before which the horrors of the late German war will fade into nothing, and which will destroy, whoever is victor, the civilisation and the progress of our generation. </a><br>
+　(もし我々が意図的に中央ヨーロッパの貧困化を目指すならば、復讐は――あえて予言するが――決して遅れることはないだろう。そうなれば、反動勢力と絶望的な革命の激動との間で行われる『最後の内戦』を長く遅らせることは何人にもできない。その内戦の惨禍の前では、先のドイツ戦争（第一次世界大戦）の恐怖など無に等しくなり、どちらが勝利しようとも、我々の世代の文明と進歩は破壊し尽くされるだろう。)
 <br><br>
 
 <a href="#">先頭</a>　<a href="#0-9">0-9</a>　<a href="#A">A</a>　 <a href="#B">B</a>　 <a href="#C">C</a>　 <a href="#D">D</a>　 <a href="#E">E</a>　 <a href="#F">F</a>　 <a href="#G">G</a>　<a href="#H">H</a>　 <a href="#I">I</a>　 <a href="#J">J</a>　 <a href="#K">K</a>　 <a href="#L">L</a>　 <a href="#M">M</a>　 <a href="#N">N</a>　<a href="#O">O</a>　 <a href="#P">P</a>　 <a href="#Q">Q</a>　 <a href="#R">R</a>　 <a href="#S">S</a>　 <a href="#T">T</a>　 <a href="#U">U</a>　<a href="#V">V</a>　 <a href="#W">W</a>　 <a href="#X">X</a>　 <a href="#Y">Y</a>　 <a href="#Z">Z</a><br>
@@ -677,6 +659,10 @@ It may be remarked here that the inertial system is a weak point of the Galilean
 <br>
 　『<a href="https://arxiv.org/html/2611.03617v1">LLMの科学的発見 能力を訓練データに遡って分析する</a>』 (2026/11/02)<br>
 　　LLMが発見を行うためには、希少な事実(モノファクト)が重要であることや、発見と幻覚は表裏一体であることを示した（らしい･･･)
+</p>
+
+<p>
+● <a href="https://boyoyon.github.io/Phrase/data/it_feels_strange.html">かつて（独立戦争で）反乱を起こした国に行くのは変な感じ（でも200年経っているから、もう問題ないでしょう）</a>
 </p>
 
 <p>
